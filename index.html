@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In Memory of My Canon PowerShot A510</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>In Loving Memory</h1>
+            <h2>Canon PowerShot A510</h2>
+            <p class="subtitle">All the moments we captured together</p>
+        </header>
+
+        <div id="auth-section" class="auth-section">
+            <h3>Connect to Google Drive</h3>
+            <p>Sign in to access your photo memories</p>
+            <button id="authorize-btn" class="auth-btn">Sign in with Google</button>
+            <button id="signout-btn" class="auth-btn" style="display: none;">Sign Out</button>
+        </div>
+
+        <div id="folder-section" class="folder-section" style="display: none;">
+            <h3>Select a Photo Folder</h3>
+            <input type="text" id="folder-id" placeholder="Paste Google Drive folder ID or URL">
+            <button id="load-folder-btn" class="auth-btn">Load Photos</button>
+            <p class="hint">To get the folder ID: Open your folder in Google Drive → Copy the URL → The ID is the last part after /folders/</p>
+        </div>
+
+        <div id="loading" class="loading" style="display: none;">
+            <p>Loading photos...</p>
+        </div>
+
+        <div class="camera-frame" id="camera-frame" style="display: none;">
+            <div class="camera-container">
+                <div class="photo-display">
+                    <img id="currentPhoto" src="" alt="Memory">
+                </div>
+                <img src="assets/canon frame.png" alt="Canon PowerShot A510" class="camera-overlay">
+            </div>
+
+            <div class="controls">
+                <button id="prevBtn" class="nav-btn">← Previous</button>
+                <div class="photo-counter">
+                    <span id="currentIndex">0</span> / <span id="totalPhotos">0</span>
+                </div>
+                <button id="nextBtn" class="nav-btn">Next →</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>Though lost, never forgotten. Thank you for all the memories. 📸</p>
+        </footer>
+    </div>
+
+    <script src="https://apis.google.com/js/api.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
